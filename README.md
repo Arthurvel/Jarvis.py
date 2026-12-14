@@ -1,4 +1,4 @@
-# DAST.py — Scanner Dinâmico de Segurança Web
+# Jarvis.py — Scanner Dinâmico de Segurança Web
 
 ![Python](https://img.shields.io/badge/python-3.8%2B-blue)
 ![Dependências](https://img.shields.io/badge/depend%C3%AAncias-requests-green)
@@ -79,17 +79,17 @@ Se uma ferramenta externa não estiver instalada, o scanner a ignora e segue.
 
 **Varredura básica**
 ```bash
-python3 DAST.py https://alvo.exemplo.com
+python3 Darvis.py https://alvo.exemplo.com
 ```
 
 **Com profundidade, limite de páginas e relatório JSON**
 ```bash
-python3 DAST.py https://alvo.exemplo.com -d 3 -m 100 -o relatorio.json
+python3 Jarvis.py https://alvo.exemplo.com -d 3 -m 100 -o relatorio.json
 ```
 
 **Aplicação com login** (mantém a sessão autenticada durante toda a varredura)
 ```bash
-python3 DAST.py "https://alvo.exemplo.com" -k \
+python3 Jarvis.py "https://alvo.exemplo.com" -k \
   --login "https://alvo.exemplo.com/login.php|usuario=admin&senha=secreta" \
   -x "logout|excluir|deletar" \
   --max-time 1800 -o relatorio.json
@@ -97,12 +97,12 @@ python3 DAST.py "https://alvo.exemplo.com" -k \
 
 **Com ferramentas externas**
 ```bash
-python3 DAST.py https://alvo.exemplo.com --sqlmap --nuclei --nikto
+python3 Jarvis.py https://alvo.exemplo.com --sqlmap --nuclei --nikto
 ```
 
 **Modo rápido** (só testes de alto sinal, limite de 120 s)
 ```bash
-python3 DAST.py https://alvo.exemplo.com --quick
+python3 Jarvis.py https://alvo.exemplo.com --quick
 ```
 
 ---
@@ -128,7 +128,7 @@ python3 DAST.py https://alvo.exemplo.com --quick
 | `-y, --yes` | Confirmar a autorização sem perguntar |
 | `-v, --verbose` | Saída detalhada |
 
-Lista completa: `python3 DAST.py -h`
+Lista completa: `python3 Jarvis.py -h`
 
 ---
 
